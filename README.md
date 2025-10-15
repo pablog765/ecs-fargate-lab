@@ -61,6 +61,3 @@ La arquitectura incluye:
 - Para producción, usa secretos (Parameter Store o Secrets Manager) para la contraseña de la DB.
 
 ---
-Si quieres, puedo:
-- Crear una rama `main` con todo listo y abrir un Codespace desde tu repo (si me das permiso),
-- O ayudarte a adaptar el `db.t3.micro` a otro tipo de instancia.
